@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.o
+*.a
+*.dSYM/
+
+# Local binaries
+main
+ingest_demo
+phase2_tests
+
+# macOS / editor
+.DS_Store
+.vscode/
